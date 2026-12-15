@@ -1,0 +1,5 @@
+invoice_number,client_name,client_company,client_email,client_address,invoice_date,due_date,payment_terms,item_description,quantity,rate,tax_rate,currency,status,notes
+1001,Alex Rivera,Northstar Studio,alex@northstar.example,"410 Pine St, Seattle, WA",2026-12-08,2026-12-22,Net 14,Brand Identity & Logo Package,1,1250,8.5,USD,Unpaid,Thank you for partnering with us.
+1001,Alex Rivera,Northstar Studio,alex@northstar.example,"410 Pine St, Seattle, WA",2026-12-08,2026-12-22,Net 14,Social Media Template Kit,3,180,8.5,USD,Unpaid,Thank you for partnering with us.
+1002,Maya Lin,Beacon Legal Group,billing@beaconlegal.example,"88 Market St, San Francisco, CA",2026-12-08,2027-01-07,Net 30,Monthly Web Maintenance Retainer,1,650,0,USD,Paid,Paid via ACH transfer.
+1003,Daniel Brooks,Harbor Logistics Ltd,accounts@harbor.example,"221B Baker St, London",2026-12-08,2026-12-23,Net 15,UI Audit & Checkout Optimization,12,95,20,GBP,Unpaid,Please include invoice #1003 on bank transfer.
